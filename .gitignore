@@ -1,0 +1,8 @@
+target/
+results/
+results_py/
+models/
+whisper-base-with-past/
+.m2_repo/
+.uv_cache/
+*.class
