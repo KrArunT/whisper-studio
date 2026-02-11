@@ -2,6 +2,8 @@
 
 Java-based Whisper transcription runner using ONNX Runtime, with both CLI and GUI execution paths.
 
+![alt text](image.png)
+
 ## What This Repository Does
 - Runs Whisper encoder/decoder ONNX models without HuggingFace pipeline wrappers.
 - Supports batch transcription from `audio/` (WAV, FLAC, MP3).
